@@ -1,0 +1,6 @@
+{
+  "name": "Smart Dukaan Calculator",
+  "description": "Fast, accurate shop weight and price calculator for Nepali and Indian Rupees (Rs.). Calculate prices for quick weights, custom gram weights, and money-to-weight conversions instantly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
